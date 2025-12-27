@@ -1,0 +1,8 @@
+
+{
+  "name": "SEDA - Sistema de Evaluación Docente Automatizado",
+  "description": "Herramienta avanzada de IA para la evaluación técnica de trabajos académicos, detección de copias literales y generación de feedback constructivo basado en rúbricas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
